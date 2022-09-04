@@ -1,64 +1,45 @@
 # Tous
 
-# tours to us(Traveling Of Universe to us)
+tours to us(Traveling Of Universe to us)
 
-지도 데이터
+## 협업 방식
 
-- [[**](http://www.gisdeveloper.co.kr/?p=2332)http://www.gisdeveloper.co.kr/?p=2332**](http://www.gisdeveloper.co.kr/?p=2332)
-- 기타
-    - [https://www.ngii.go.kr/world/mapdownload05.html](https://www.ngii.go.kr/world/mapdownload05.html)
-    - [http://data.nsdi.go.kr/dataset](http://data.nsdi.go.kr/dataset)
+- 모든 문서관리는 Github에서 하도록
+- 프로젝트 관련 알림를 위한 툴은? (e.g. slack, kakaotalk 등)
+- Github에서의 협업 방식
+    - branch 전략
+    - review, merge 방식
+    - eslint, prettier
 
-지도 관련 라이브러리 (d3.js)
+## 기술 스택
 
-- [https://myhappyman.tistory.com/97](https://myhappyman.tistory.com/97)
-- [https://teeeeeeemo.tistory.com/35](https://teeeeeeemo.tistory.com/35)
+### Front-End
+- language: [typescript](https://www.typescriptlang.org/)
+- style: [chakra ui](https://chakra-ui.com/)
+- framework: [React](https://ko.reactjs.org/)
+- data visualization: [d3.js](https://github.com/d3/d3)
 
-지도 그리기 라이브러리
+### Back-End
+- language: [python](https://www.python.org/)
+- framework: [FastAPI](https://fastapi.tiangolo.com/)
 
-- javascript
-    
-    https://github.com/d3/d3
-    
+## 배포
+- AWS Lightsail 사용하여 개발 및 PoC
+- Github Actions를 사용하여 CI 환경 구성
+- Webhook을 사용하여 CD 환경 구성
 
-load with python
+## 역할
+- 백엔드, 프론트엔드 구분 없이 다같이 참여 (프로젝트의 전체 흐름을 파악하기 위해서)
 
-- [https://gis.stackexchange.com/questions/113799/reading-shapefile-in-python](https://gis.stackexchange.com/questions/113799/reading-shapefile-in-python)
+## 1차 목표
+- 제한된 환경에서 제 3자에게 시연할 수 있을 정도
+    - 고정된 데이터에서 보여주기
+- 데드라인
+    - 22년 12월 30일까지
 
-three.js / d3.js
+## Release
 
-→ 3D모델 구현, 데이터 시각화를 위한 라이브러리
-
-→ 수학 관련지식 필요
-
-논의내용
-
-- 협업방식
-    - 모든 문서관리는 Github에서 하도록
-    - 프로젝트 관련 알림를 위한 툴은? (e.g. slack, kakaotalk 등)
-    - Github에서의 협업 방식
-        - branch 전략
-        - review, merge 방식
-        - eslint, prettier
-- 기술 스택
-    - language: [[typescript](https://www.typescriptlang.org/)](https://www.typescriptlang.org/)
-    - style: [[chakra ui](https://chakra-ui.com/)](https://chakra-ui.com/)
-    - framework: [[React](https://ko.reactjs.org/)](https://ko.reactjs.org/)
-    - data visualization: https://github.com/d3/d3
-- 배포
-    - AWS Lightsail
-- 1차 완성목표
-    - 제한된 환경에서 제 3자에게 시연할 수 있을 정도
-        - 고정된 데이터에서 보여주기 정도?
-    - 데드라인?
-        - 22년 12월 30일까지
-- 어떻게 역할 배분할 지
-    - 다 같이 참여 하는 형태 (포지션 구분 없이)
-
-# 기능 리스트
-
-## 1차
-
+### v0.1.a
 - 지도 그리기
     - 서울의 임의의 3개 구를 선택해서 각자 지도 그리기
         - 서영: 강남
@@ -72,11 +53,26 @@ three.js / d3.js
     - 게시판 생성 / 수정 / 삭제
     - 지도에 그려져 있는 선과 연동
 
----
-
-## 2차
-
+### v0.1.a 이후
 - 이미지에서 원하는 데이터 뽑아내기
 - 지도 주기적으로 업데이트 되어야 함
 - 필터링 조건 (사용자가 없을때 / 많을때)
 - 이미지 용량 처리 (압축?)
+
+## Reference
+
+### 지도 데이터
+
+- [**http://www.gisdeveloper.co.kr/?p=2332**](http://www.gisdeveloper.co.kr/?p=2332)
+- 기타
+    - [https://www.ngii.go.kr/world/mapdownload05.html](https://www.ngii.go.kr/world/mapdownload05.html)
+    - [http://data.nsdi.go.kr/dataset](http://data.nsdi.go.kr/dataset)
+
+### d3 사용관련 참고 자료 (d3.js)
+
+- [https://myhappyman.tistory.com/97](https://myhappyman.tistory.com/97)
+- [https://teeeeeeemo.tistory.com/35](https://teeeeeeemo.tistory.com/35)
+    
+### load with python
+
+- https://gis.stackexchange.com/questions/113799/reading-shapefile-in-python
