@@ -68,6 +68,10 @@ tours to us(Traveling Of Universe to us)
     - [https://www.ngii.go.kr/world/mapdownload05.html](https://www.ngii.go.kr/world/mapdownload05.html)
     - [http://data.nsdi.go.kr/dataset](http://data.nsdi.go.kr/dataset)
 
+### mapshaper (지도 데이터 변환)
+
+- [mapshaper](https://mapshaper.org/)
+
 ### d3 사용관련 참고 자료 (d3.js)
 
 - [https://myhappyman.tistory.com/97](https://myhappyman.tistory.com/97)
